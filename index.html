@@ -1,0 +1,115 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Dashboard Student</title>
+
+    <!-- Bootstrap CSS -->
+    <link
+      href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.8/dist/css/bootstrap.min.css"
+      rel="stylesheet"
+    />
+
+    <!-- Bootstrap Icons -->
+    <link
+      rel="stylesheet"
+      href="https://cdn.jsdelivr.net/npm/bootstrap-icons@1.13.1/font/bootstrap-icons.min.css"
+    />
+
+    <!-- link CSS manual -->
+    <link rel="stylesheet" href="style.css" />
+  </head>
+  <body>
+    <section class="container py-5">
+      <!-- Header -->
+      <div class="text-center mb-4">
+        <h1 class="fw-bold mb-2">
+          <i class="bi bi-mortarboard-fill me-2"></i>
+          Data Nilai Siswa
+        </h1>
+
+        <p class="text-muted mb-0">Daftar nilai siswa berdasarkan kelas</p>
+      </div>
+
+      <!-- Card Utama -->
+      <div class="card border-0 shadow-sm rounded-4">
+        <div class="card-body p-4">
+          <!-- Search -->
+          <div class="row align-items-center mb-4">
+            <div class="col-md-6">
+              <label for="cari" class="form-label fw-semibold">
+                Cari Siswa
+              </label>
+
+              <div class="input-group">
+                <span class="input-group-text bg-white">
+                  <i class="bi bi-search"></i>
+                </span>
+
+                <input
+                  type="search"
+                  class="form-control"
+                  id="cari"
+                  placeholder="Cari berdasarkan nama..."
+                />
+              </div>
+            </div>
+          </div>
+
+          <!-- Table -->
+          <div class="table-responsive">
+            <table class="table table-hover align-middle mb-0" id="table">
+              <thead class="table-dark">
+                <tr>
+                  <th scope="col" class="text-center">No</th>
+
+                  <th scope="col">Nama</th>
+
+                  <th scope="col">Kelas</th>
+
+                  <th scope="col" class="text-center">Score (Nilai)</th>
+                </tr>
+              </thead>
+
+              <tbody id="tbody">
+                <!-- Data dari JavaScript -->
+                <div id="eror"></div>
+              </tbody>
+            </table>
+          </div>
+
+          <!-- Rata-rata -->
+          <div class="d-flex justify-content-end mt-4">
+            <div class="average-card d-flex gap-3" id="rataRataNilai">
+              <!-- Rata-rata dari JavaScript -->
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- <section class="container">
+    <input type="search" name="" id="cari" />
+
+    <table class="table" id="table">
+      <thead>
+        <tr>
+          <th scope="col">No</th>
+          <th scope="col">Nama</th>
+          <th scope="col">Kelas</th>
+          <th scope="col">Score(Nilai)</th>
+        </tr>
+      </thead>
+      <tbody id="tbody"></tbody>
+    </table>
+
+    <section class="d-flex justify-content-end" id="rataRataNilai"></section>
+</section> -->
+    <!-- Bootstrap JS -->
+    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.8/dist/js/bootstrap.bundle.min.js"></script>
+
+    <!-- link file javascript -->
+    <script src="script.js"></script>
+  </body>
+</html>

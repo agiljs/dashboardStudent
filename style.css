@@ -1,0 +1,70 @@
+/* Background halaman */
+body {
+  background-color: #f8f9fa;
+}
+
+/* Judul halaman */
+h1 {
+  color: #212529;
+}
+
+/* Card utama */
+.card {
+  background-color: #ffffff;
+}
+
+/* Search input */
+#cari {
+  border-left: none;
+}
+
+#cari:focus {
+  box-shadow: none;
+  border-color: #dee2e6;
+}
+
+/* Icon search */
+.input-group-text {
+  border-right: none;
+}
+
+/* Header tabel */
+.table-dark th {
+  padding: 16px;
+  font-size: 0.9rem;
+}
+
+/* Isi tabel */
+.table tbody td,
+.table tbody th {
+  padding: 16px;
+}
+
+/* Hover tabel */
+.table-hover tbody tr {
+  transition: all 0.2s ease;
+}
+
+.table-hover tbody tr:hover {
+  transform: translateY(-1px);
+}
+
+/* Card rata-rata */
+.average-card {
+  background-color: #f8f9fa;
+  border: 1px solid #dee2e6;
+  border-radius: 12px;
+  padding: 12px 20px;
+}
+
+/* Tampilan mobile */
+@media (max-width: 576px) {
+  .container {
+    padding-left: 15px;
+    padding-right: 15px;
+  }
+
+  .card-body {
+    padding: 20px !important;
+  }
+}
